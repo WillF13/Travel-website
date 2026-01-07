@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.CSS">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <title>Flairont</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <script src="main.js"></script>
+    <h1>Flairont</h1>
+    <p style="color: blue">
+    </p>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Lux<span>Stay</span></a>
+                <div class="nav-links">
+                    <a href="#" class="active">Home</a>
+                    <a href="#">Destinations</a>
+                    <a href="#">Deals</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a
+                </div>
+                <div class="user-actions">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="search-section">
+        <div class="search-container">
+            <h1 class="search-title">Find Your Perfect Stay</h1>
+            <p class="search-subtitle">Discover and book hotels, resorts, and unique accommodations worldwide</p>
+            <div class="search-box">
+                <div class="search-tabs">
+                    <div class="search-tab active">Hotels</div>
+                    <div class="search-tab">Flights</div>
+                    <div class="search-tab">Packages</div>
+                </div>
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" class="form-control" placeholder="Where are you going?">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-in">Check-in</label>
+                        <input type="date" id="check-in" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-out">Check-out</label>
+                        <input type="date" id="check-out" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <select id="guests" class="form-control">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5+ Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary search-btn">Search Hotels</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="results-section">
+        <div class="container">
+            <h2 class="section-title">Hotels in New York</h2>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <div class="filter-btn active">All</div>
+                    <div class="filter-btn">Hotels</div>
+                    <div class="filter-btn">Resorts</div>
+                    <div class="filter-btn">Apartments</div>
+                    <div class="filter-btn">Villas</div>
+                </div>
+                <div class="filter-group">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort" class="sort-select">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-low">Price (Low to High)</option>
+                        <option value="price-high">Price (High to Low)</option>
+                        <option value="rating">Rating</option>
+                        <option value="distance">Distance</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="hotel-list">
+                <!-- Hotel Card 1 -->
+                <div class="hotel-card">
+                    <div class="hotel-image-container">
+                        <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="The Ritz-Carlton" class="hotel-image">
+                        <div class="hotel-badge">Best Seller</div>
+                    </div>
+                    <div class="hotel-details">
+                        <h3 class="hotel-name">The Ritz-Carlton</h3>
+                        <div class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Midtown, New York</span>
+                        </div>
+                        <div class="hotel-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-value">4.7</span>
+                            <span class="rating-count">(1,284 reviews)</span>
+                        </div>
+                        <div class="hotel-features">
+                            <div class="feature">
+                                <i class="fas fa-wifi"></i>
+                                <span>Free WiFi</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-swimming-pool"></i>
+                                <span>Pool</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-utensils"></i>
+                                <span>Restaurant</span>
+                            </div>
+                        </div>
+                        <div class="hotel-price">
+                            <div>
+                                <div class="price">$299</div>
+                                <div class="price-per-night">per night</div>
+                            </div>
+                            <button class="btn btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Card 2 -->
+                <div class="hotel-card">
+                    <div class="hotel-image-container">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="The Plaza Hotel" class="hotel-image">
+                    </div>
+                    <div class="hotel-details">
+                        <h3 class="hotel-name">The Plaza Hotel</h3>
+                        <div class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Central Park, New York</span>
+                        </div>
+                        <div class="hotel-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-value">4.2</span>
+                            <span class="rating-count">(892 reviews)</span>
+                        </div>
+                        <div class="hotel-features">
+                            <div class="feature">
+                                <i class="fas fa-wifi"></i>
+                                <span>Free WiFi</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-spa"></i>
+                                <span>Spa</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-parking"></i>
+                                <span>Parking</span>
+                            </div>
+                        </div>
+                        <div class="hotel-price">
+                            <div>
+                                <div class="price">$349</div>
+                                <div class="price-per-night">per night</div>
+                            </div>
+                            <button class="btn btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Card 3 -->
+                <div class="hotel-card">
+                    <div class="hotel-image-container">
+                        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="The Greenwich Hotel" class="hotel-image">
+                        <div class="hotel-badge">Limited Deal</div>
+                    </div>
+                    <div class="hotel-details">
+                        <h3 class="hotel-name">The Greenwich Hotel</h3>
+                        <div class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tribeca, New York</span>
+                        </div>
+                        <div class="hotel-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-value">4.9</span>
+                            <span class="rating-count">(756 reviews)</span>
+                        </div>
+                        <div class="hotel-features">
+                            <div class="feature">
+                                <i class="fas fa-wifi"></i>
+                                <span>Free WiFi</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-dumbbell"></i>
+                                <span>Gym</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-glass-martini-alt"></i>
+                                <span>Bar</span>
+                            </div>
+                        </div>
+                        <div class="hotel-price">
+                            <div>
+                                <div class="price">$279</div>
+                                <div class="price-per-night">per night</div>
+                            </div>
+                            <button class="btn btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Card 4 -->
+                <div class="hotel-card">
+                    <div class="hotel-image-container">
+                        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="The Standard High Line" class="hotel-image">
+                    </div>
+                    <div class="hotel-details">
+                        <h3 class="hotel-name">The Standard High Line</h3>
+                        <div class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Meatpacking District, New York</span>
+                        </div>
+                        <div class="hotel-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-value">4.1</span>
+                            <span class="rating-count">(1,032 reviews)</span>
+                        </div>
+                        <div class="hotel-features">
+                            <div class="feature">
+                                <i class="fas fa-wifi"></i>
+                                <span>Free WiFi</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-umbrella-beach"></i>
+                                <span>Beach Access</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-concierge-bell"></i>
+                                <span>Room Service</span>
+                            </div>
+                        </div>
+                        <div class="hotel-price">
+                            <div>
+                                <div class="price">$229</div>
+                                <div class="price-per-night">per night</div>
+                            </div>
+                            <button class="btn btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container" id="map">
+                <!-- Map will be rendered here -->
+            </div>
+
+            <div class="pagination">
+                <div class="page-btn"><i class="fas fa-chevron-left"></i></div>
+                <div class="page-btn active">1</div>
+                <div class="page-btn">2</div>
+                <div class="page-btn">3</div>
+                <div class="page-btn">4</div>
+                <div class="page-btn">5</div>
+                <div class="page-btn"><i class="fas fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LuxStay</h3>
+                    <p>Find your perfect stay with our curated selection of hotels, resorts, and unique accommodations worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Deals & Offers</a></li>
+                        <li><a href="#">Travel Guides</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Cancellation Options</a></li>
+                        <li><a href="#">Safety Information</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 LuxStay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Complete Your Booking</h2>
+            <div id="modalContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript will go here
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tab switching
+            const tabs = document.querySelectorAll('.search-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // Date pickers - set min date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('check-in').min = today;
+            
+            // Update check-out min date when check-in changes
+            document.getElementById('check-in').addEventListener('change', function() {
+                const checkInDate = this.value;
+                document.getElementById('check-out').min = checkInDate;
+                
+                // If check-out is before new check-in, reset it
+                if (document.getElementById('check-out').value < checkInDate) {
+                    document.getElementById('check-out').value = '';
+                }
+            });
+
+            // Filter buttons
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    // In a real app, you would filter the results here
+                });
+            });
+
+            // Sort select
+            document.getElementById('sort').addEventListener('change', function() {
+                // In a real app, you would sort the results here
+                console.log('Sort by:', this.value);
+            });
+
+            // Book Now buttons
+            const bookNowBtns = document.querySelectorAll('.hotel-price .btn');
+            bookNowBtns.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const hotelCard = this.closest('.hotel-card');
+                    const hotelName = hotelCard.querySelector('.hotel-name').textContent;
+                    const hotelPrice = hotelCard.querySelector('.price').textContent;
+                    
+                    // In a real app, you would fetch more details from an API
+                    openBookingModal(hotelName, hotelPrice);
+                });
+            });
+
+            // Modal functionality
+            const modal = document.getElementById('bookingModal');
+            const closeModal = document.querySelector('.close-modal');
+            
+            function openBookingModal(hotelName, price) {
+                document.getElementById('modalContent').innerHTML = `
+                    <div class="booking-details">
+                        <h3>${hotelName}</h3>
+                        <p>Price: ${price} per night</p>
+                        
+                        <form id="bookingForm" style="margin-top: 20px;">
+                            <div class="form-group">
+                                <label for="check-in-modal">Check-in Date</label>
+                                <input type="date" id="check-in-modal" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out-modal">Check-out Date</label>
+                                <input type="date" id="check-out-modal" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="rooms">Rooms</label>
+                                <select id="rooms" class="form-control" required>
+                                    <option value="1">1 Room</option>
+                                    <option value="2">2 Rooms</option>
+                                    <option value="3">3 Rooms</option>
+                                    <option value="4">4 Rooms</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests-modal">Guests per Room</label>
+                                <select id="guests-modal" class="form-control" required>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2" selected>2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="special-requests">Special Requests</label>
+                                <textarea id="special-requests" class="form-control" rows="3" placeholder="Any special requests?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; margin-top: 20px;">Complete Booking</button>
+                        </form>
+                    </div>
+                `;
+                
+                // Set dates in modal
+                const checkIn = document.getElementById('check-in').value;
+                const checkOut = document.getElementById('check-out').value;
+                
+                if (checkIn) document.getElementById('check-in-modal').value = checkIn;
+                if (checkOut) document.getElementById('check-out-modal').value = checkOut;
+                
+                // Set min dates in modal
+                document.getElementById('check-in-modal').min = today;
+                if (checkIn) {
+                    document.getElementById('check-out-modal').min = checkIn;
+                }
+                
+                // Show modal
+                modal.style.display = 'flex';
+                
+                // Add form submission handler
+                document.getElementById('bookingForm').addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // In a real app, you would process the payment here
+                    alert('Booking confirmed! Thank you for your reservation.');
+                    modal.style.display = 'none';
+                });
+            }
+            
+            closeModal.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+
+            // Initialize map (this is a placeholder - in a real app you would use Google Maps or Mapbox)
+            function initMap() {
+                // This would be replaced with actual map initialization code
+                const mapElement = document.getElementById('map');
+                mapElement.innerHTML = '<div style="width:100%;height:100%;display:flex;justify-content:center;align-items:center;background:#f0f0f0;color:#666;"><p>Map would be displayed here with hotel locations</p></div>';
+            }
+            
+            initMap();
+        });
+    </script>
+</body>
+</html>tml>
